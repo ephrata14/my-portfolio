@@ -1,0 +1,143 @@
+.avatar {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+}
+.avatar {
+    transition: all 0.4s ease;
+    box-shadow: 0 0 20px #00d9ff;
+}
+
+.avatar:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 40px #00d9ff;
+}
+.avatar {
+    display: block;
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+}
+.contact-form {
+    max-width: 550px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 15px;
+    border: 1px solid #00d9ff;
+    border-radius: 10px;
+    background: #151b35;
+    color: white;
+    font-size: 16px;
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    box-shadow: 0 0 12px #00d9ff;
+}
+
+.contact-form button {
+    cursor: pointer;
+}
+.contact-form h3 {
+    color: #00d9ff;
+    margin-bottom: 10px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 12px;
+    border: 1px solid #00d9ff;
+    border-radius: 12px;
+    background: #151b35;
+    color: white;
+    font-size: 16px;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    box-shadow: 0 0 15px #00d9ff;
+    outline: none;
+}
+
+.contact-form button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 20px #00d9ff;
+}
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.social-links a {
+    color: #00d9ff;
+    text-decoration: none;
+    padding: 12px 20px;
+    border: 1px solid #00d9ff;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background: #00d9ff;
+    color: #10152f;
+    transform: translateY(-5px);
+}
+.contact {
+    text-align: center;
+    padding: 60px 20px;
+    background: #f5f3ff;
+}
+
+.contact h2 {
+    font-size: 32px;
+    color: #6c35c9;
+    margin-bottom: 10px;
+}
+
+.contact-box {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.contact-item {
+    background: white;
+    padding: 25px;
+    width: 250px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.contact-item h3 {
+    color: #6c35c9;
+}
+
+.contact-item a {
+    color: #333;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact-item a:hover {
+    color: #6c35c9;
+}
